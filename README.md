@@ -1,4 +1,4 @@
-# LocaFact — Privacy-First Compliance, Payments, Tax & Developer Tools (`*.locafact.com`)
+# LocaFact — Privacy-First Compliance, Payroll, Tax & Developer Tools (`*.locafact.com`)
 
 Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Swiss, Canadian, Australian, and B2B SaaS** teams — plus deterministic Cloudflare Edge MCP servers & Gemini CLI extensions (`gemini-cli-extension`).
 
@@ -6,15 +6,16 @@ Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Swiss, Can
 - **DA 96+ Tool Hub & `llms.txt`:** https://applecore2002-sketch.github.io/
 - **LocaFact Render Edge API & MCP:** https://locafact.com/workflows (`https://locafact.com/mcp`)
 
-## 15 Live Compliance, Sustainability, Payment & Developer Tools (`*.locafact.com`)
+## 16 Live Compliance, Payroll, Sustainability & Developer Tools (`*.locafact.com`)
 
-| Tool | Official Web App (Zero Upload) | Open-Source MIT CLI | Edition | Scope |
+| Tool | Official Web App (Zero Upload) | Open-Source MIT CLI | One-Time Pro | Scope |
 | --- | --- | --- | --- | --- |
-| **EU EUDR GeoJSON & TRACES NT Polygon Pre-Validator & Auto-Repair** | [eudr.locafact.com](https://eudr.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-eudr-geojson-validator) | Free Local & MIT | EU Regulation 2023/1115 WGS84 geodesic >4 ha check, RFC 7946 winding, Z-strip, bowtie & Lat/Lon repair |
-| **EU SEPA ISO 20022 pain.001.001.09 XML Builder & Validator** | [sepa.locafact.com](https://sepa.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-sepa-pain001-v09-validator) | Free Local & MIT | Mandatory Nov 2026+ structured PstlAdr builder & deep pain.001 XML inspector across 36 SEPA countries |
+| **US SSA EFW2 512-Byte W-2 Wage File Validator & CSV Generator** | [efw2.locafact.com](https://efw2.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/us-ssa-efw2-w2-validator) | $49 / $119 | SSA Pub 42-007 512-byte RA/RE/RW/RT/RF builder & deep validator: 2026 $184,500 OASDI cap, 6.2% FICA & Excel SSN/ZIP guard (due 31 Jan 2027) |
+| **EU EUDR GeoJSON & TRACES NT Polygon Pre-Validator & Auto-Repair** | [eudr.locafact.com](https://eudr.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-eudr-geojson-validator) | €49 / €119 | EU Regulation 2023/1115 WGS84 geodesic >4 ha check, RFC 7946 winding, Z-strip, bowtie & Lat/Lon repair |
+| **EU SEPA ISO 20022 pain.001.001.09 XML Builder & Validator** | [sepa.locafact.com](https://sepa.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-sepa-pain001-v09-validator) | €49 / €119 | Mandatory Nov 2026+ structured PstlAdr builder & deep pain.001 XML inspector across 36 SEPA countries |
 | **US 94-Byte NACHA (.ach) Validator & CSV Generator** | [ach.locafact.com](https://ach.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/us-nacha-ach-validator) | $49 / $119 | Byte-exact 94-char PPD/CCD .ach builder & deep validator: ABA Mod-10, Entry Hash & 10-line blocking |
 | **US IRS IRIS 1099-NEC & 1099-MISC CSV Validator & Auto-Chunker** | [1099.locafact.com](https://1099.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/us-irs-iris-1099-validator) | $39 / $99 | IRS Pub 5717 hygiene, Excel leading-zero SSN/ZIP catch, 100/250-row UTF-8 chunking & Copy B statements |
-| **EU DAC7 & UK HMRC MRDPO DPI-XML v1.0** | [dac7.locafact.com](https://dac7.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-uk-dac7-dpi-validator) | €69 / €149 | EU-27 + UK DPI_OECD v1.0 XML, UK UTR Mod-11, IBAN Mod-97, €2,000/30-tx safe harbor, A4 Seller Statements |
+| **EU DAC7 & UK HMRC MRDPO DPI-XML v1.0** | [dac7.locafact.com](https://dac7.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-uk-dac7-dpi-validator) | €69 / €149 | EU-27 + UK DPI_OECD v1.0 whole-number xsd:integer XML, existing XML pre-validator, UK UTR Mod-11, €2,000/30-tx safe harbor & A4 Seller Statements |
 | **EU E-Invoice Precheck (XRechnung / ZUGFeRD / Factur-X)** | [einvoice.locafact.com](https://einvoice.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-einvoice-precheck) | €29 / €69 | EN 16931 & BR-DE-15 validator, DATEV EXTF & French FEC batch exporter |
 | **EU BFSG & DSGVO Compliance Guard** | [bfsg.locafact.com](https://bfsg.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-bfsg-dsgvo-check) | €29 / €79 | WCAG 2.2 AA unrounded contrast precision & DSGVO external CDN/Google Fonts leak scanner |
 | **UK HMRC CIS Monthly PDS & CIS300 Reconciler** | [cis.locafact.com](https://cis.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/uk-cis-pds-validator) | €34 / €89 | UK UTR Mod-11, 0%/20%/30% CIS deduction engine, printable A4 PDS batch & CIS300 summary |
@@ -26,10 +27,11 @@ Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Swiss, Can
 | **AgentSEO Guard MCP (Static HTML SEO Diff Auditor)** | [agentseo.locafact.com](https://agentseo.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/agentseo-guard-mcp) | $29 / $79 | Remote Streamable HTTP MCP & Gemini CLI Extension generating reversible Git diffs |
 | **Workflow SEO & GEO Skills + Free SKILL.md Builder** | [skills.locafact.com](https://skills.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/workflow-seo-skills-free) | $19 / $29 | Deterministic SKILL.md generator, robots.txt AI crawler checker & llms.txt validator |
 
-## Install Locally via Homebrew (`macOS` / `Linux` — 8 Formulae)
+## Install Locally via Homebrew (`macOS` / `Linux` — 9 Formulae)
 
 ```bash
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
+brew install us-ssa-efw2-w2-validator      # US SSA EFW2 512-Byte W-2 (2026)
 brew install eu-eudr-geojson-validator     # EU EUDR GeoJSON & TRACES NT Repair
 brew install eu-sepa-pain001-v09-validator # EU SEPA ISO 20022 pain.001.001.09 XML
 brew install us-nacha-ach-validator        # US 94-Byte NACHA (.ach) Validator
