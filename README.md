@@ -1,15 +1,16 @@
 # LocaFact — Privacy-First Compliance, Tax & Developer Tools (`*.locafact.com`)
 
-Zero-upload, browser-local & offline CLI validators for **EU, UK, Swiss, Canadian, Australian, and B2B SaaS** teams — plus deterministic Cloudflare Edge MCP servers & Gemini CLI extensions.
+Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Swiss, Canadian, Australian, and B2B SaaS** teams — plus deterministic Cloudflare Edge MCP servers & Gemini CLI extensions.
 
 - **Full Product Directory:** https://locafact.com/tools
 - **DA 96+ Tool Hub & `llms.txt`:** https://applecore2002-sketch.github.io/
 - **LocaFact Render Edge API & MCP:** https://locafact.com/workflows (`https://locafact.com/mcp`)
 
-## 11 Live Compliance & Developer Tools (`*.locafact.com`)
+## 12 Live Compliance & Developer Tools (`*.locafact.com`)
 
 | Tool | Official Web App (Zero Upload) | Open-Source MIT CLI | One-Time Pro Pack | Scope |
 | --- | --- | --- | --- | --- |
+| **US IRS IRIS 1099-NEC & 1099-MISC CSV Validator & Auto-Chunker** | [1099.locafact.com](https://1099.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/us-irs-iris-1099-validator) | $39 / $99 | IRS Pub 5717 hygiene, Excel leading-zero SSN/ZIP catch, 100/250-row UTF-8 chunking & Copy B statements |
 | **EU DAC7 & UK HMRC MRDPO DPI-XML v1.0** | [dac7.locafact.com](https://dac7.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-uk-dac7-dpi-validator) | €69 / €149 | EU-27 + UK DPI_OECD v1.0 XML, UK UTR Mod-11, IBAN Mod-97, €2,000/30-tx safe harbor, A4 Seller Statements |
 | **EU E-Invoice Precheck (XRechnung / ZUGFeRD / Factur-X)** | [einvoice.locafact.com](https://einvoice.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-einvoice-precheck) | €29 / €69 | EN 16931 & BR-DE-15 validator, DATEV EXTF & French FEC batch exporter |
 | **EU BFSG & DSGVO Compliance Guard** | [bfsg.locafact.com](https://bfsg.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-bfsg-dsgvo-check) | €29 / €79 | WCAG 2.2 AA unrounded contrast precision & DSGVO external CDN/Google Fonts leak scanner |
@@ -22,17 +23,18 @@ Zero-upload, browser-local & offline CLI validators for **EU, UK, Swiss, Canadia
 | **AgentSEO Guard MCP (Static HTML SEO Diff Auditor)** | [agentseo.locafact.com](https://agentseo.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/agentseo-guard-mcp) | $29 / $79 | Remote Streamable HTTP MCP & Gemini CLI Extension generating reversible Git diffs |
 | **Workflow SEO & GEO Skills + Free SKILL.md Builder** | [skills.locafact.com](https://skills.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/workflow-seo-skills-free) | $19 / $29 | Deterministic SKILL.md generator, robots.txt AI crawler checker & llms.txt validator |
 
-## Install Locally via Homebrew (`macOS` / `Linux`)
+## Install Locally via Homebrew (`macOS` / `Linux` — 5 Formulae)
 
 ```bash
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
+brew install us-irs-iris-1099-validator # US IRS IRIS 1099-NEC / MISC CSV Validator
 brew install eu-uk-dac7-dpi-validator   # EU DAC7 & UK HMRC MRDPO DPI-XML v1.0
 brew install eu-bfsg-dsgvo-check        # German BFSG WCAG 2.2 AA & DSGVO Fonts
 brew install sec-questionnaire-vault    # Zero-Hallucination Security Questionnaire Vault
 brew install au-ato-tpar-validator      # Australia ATO TPAR.C01 & ABN Mod-89
 ```
 
-## Install in Gemini CLI (`gemini-extension.json`)
+## Install in Gemini CLI (`gemini-extension.json` + `GEMINI.md`)
 
 ```bash
 gemini extensions install https://github.com/applecore2002-sketch/locafact-render-mcp
@@ -44,5 +46,3 @@ gemini extensions install https://github.com/applecore2002-sketch/agentseo-guard
 - `applecore2002-sketch/eu-bfsg-dsgvo-check@v1.1.0` — Fail PRs on WCAG 2.2 AA contrast or DSGVO CDN leaks
 - `applecore2002-sketch/sec-questionnaire-vault@v1.1.0` — Check security questionnaire coverage in CI
 - `applecore2002-sketch/agentseo-guard-action@v1.0.0` — Static HTML SEO metadata guard
-
-All client-side compliance engines run 100% locally in your browser or Node.js CLI — zero file uploads, zero recurring SaaS subscriptions.
