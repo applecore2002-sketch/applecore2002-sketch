@@ -6,10 +6,11 @@ Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Swiss, Can
 - **DA 96+ Tool Hub & `llms.txt`:** https://applecore2002-sketch.github.io/
 - **LocaFact Render Edge API & MCP:** https://locafact.com/workflows (`https://locafact.com/mcp`)
 
-## 13 Live Compliance, Payment & Developer Tools (`*.locafact.com`)
+## 14 Live Compliance, Payment & Developer Tools (`*.locafact.com`)
 
-| Tool | Official Web App (Zero Upload) | Open-Source MIT CLI | One-Time Pro Pack | Scope |
+| Tool | Official Web App (Zero Upload) | Open-Source MIT CLI | Edition | Scope |
 | --- | --- | --- | --- | --- |
+| **EU SEPA ISO 20022 pain.001.001.09 XML Builder & Validator** | [sepa.locafact.com](https://sepa.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-sepa-pain001-v09-validator) | Free Local & MIT | Mandatory Nov 2026+ structured PstlAdr builder & deep pain.001 XML inspector across 36 SEPA countries |
 | **US 94-Byte NACHA (.ach) Validator & CSV Generator** | [ach.locafact.com](https://ach.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/us-nacha-ach-validator) | $49 / $119 | Byte-exact 94-char PPD/CCD .ach builder & deep validator: ABA Mod-10, Entry Hash & 10-line blocking |
 | **US IRS IRIS 1099-NEC & 1099-MISC CSV Validator & Auto-Chunker** | [1099.locafact.com](https://1099.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/us-irs-iris-1099-validator) | $39 / $99 | IRS Pub 5717 hygiene, Excel leading-zero SSN/ZIP catch, 100/250-row UTF-8 chunking & Copy B statements |
 | **EU DAC7 & UK HMRC MRDPO DPI-XML v1.0** | [dac7.locafact.com](https://dac7.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-uk-dac7-dpi-validator) | €69 / €149 | EU-27 + UK DPI_OECD v1.0 XML, UK UTR Mod-11, IBAN Mod-97, €2,000/30-tx safe harbor, A4 Seller Statements |
@@ -24,16 +25,17 @@ Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Swiss, Can
 | **AgentSEO Guard MCP (Static HTML SEO Diff Auditor)** | [agentseo.locafact.com](https://agentseo.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/agentseo-guard-mcp) | $29 / $79 | Remote Streamable HTTP MCP & Gemini CLI Extension generating reversible Git diffs |
 | **Workflow SEO & GEO Skills + Free SKILL.md Builder** | [skills.locafact.com](https://skills.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/workflow-seo-skills-free) | $19 / $29 | Deterministic SKILL.md generator, robots.txt AI crawler checker & llms.txt validator |
 
-## Install Locally via Homebrew (`macOS` / `Linux` — 6 Formulae)
+## Install Locally via Homebrew (`macOS` / `Linux` — 7 Formulae)
 
 ```bash
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
-brew install us-nacha-ach-validator     # US 94-Byte NACHA (.ach) Validator & Generator
-brew install us-irs-iris-1099-validator # US IRS IRIS 1099-NEC / MISC CSV Validator
-brew install eu-uk-dac7-dpi-validator   # EU DAC7 & UK HMRC MRDPO DPI-XML v1.0
-brew install eu-bfsg-dsgvo-check        # German BFSG WCAG 2.2 AA & DSGVO Fonts
-brew install sec-questionnaire-vault    # Zero-Hallucination Security Questionnaire Vault
-brew install au-ato-tpar-validator      # Australia ATO TPAR.C01 & ABN Mod-89
+brew install eu-sepa-pain001-v09-validator # EU SEPA ISO 20022 pain.001.001.09 XML
+brew install us-nacha-ach-validator        # US 94-Byte NACHA (.ach) Validator
+brew install us-irs-iris-1099-validator    # US IRS IRIS 1099-NEC / MISC CSV
+brew install eu-uk-dac7-dpi-validator      # EU DAC7 & UK HMRC MRDPO DPI-XML v1.0
+brew install eu-bfsg-dsgvo-check           # German BFSG WCAG 2.2 AA & DSGVO Fonts
+brew install sec-questionnaire-vault       # Security Questionnaire Local Vault
+brew install au-ato-tpar-validator         # Australia ATO TPAR.C01 & ABN Mod-89
 ```
 
 ## Install in Gemini CLI (`gemini-extension.json` + `GEMINI.md`)
