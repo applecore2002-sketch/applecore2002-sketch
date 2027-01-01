@@ -6,10 +6,11 @@ Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Swiss, Can
 - **DA 96+ Tool Hub & `llms.txt`:** https://applecore2002-sketch.github.io/
 - **LocaFact Render Edge API & MCP:** https://locafact.com/workflows (`https://locafact.com/mcp`)
 
-## 14 Live Compliance, Payment & Developer Tools (`*.locafact.com`)
+## 15 Live Compliance, Sustainability, Payment & Developer Tools (`*.locafact.com`)
 
 | Tool | Official Web App (Zero Upload) | Open-Source MIT CLI | Edition | Scope |
 | --- | --- | --- | --- | --- |
+| **EU EUDR GeoJSON & TRACES NT Polygon Pre-Validator & Auto-Repair** | [eudr.locafact.com](https://eudr.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-eudr-geojson-validator) | Free Local & MIT | EU Regulation 2023/1115 WGS84 geodesic >4 ha check, RFC 7946 winding, Z-strip, bowtie & Lat/Lon repair |
 | **EU SEPA ISO 20022 pain.001.001.09 XML Builder & Validator** | [sepa.locafact.com](https://sepa.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-sepa-pain001-v09-validator) | Free Local & MIT | Mandatory Nov 2026+ structured PstlAdr builder & deep pain.001 XML inspector across 36 SEPA countries |
 | **US 94-Byte NACHA (.ach) Validator & CSV Generator** | [ach.locafact.com](https://ach.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/us-nacha-ach-validator) | $49 / $119 | Byte-exact 94-char PPD/CCD .ach builder & deep validator: ABA Mod-10, Entry Hash & 10-line blocking |
 | **US IRS IRIS 1099-NEC & 1099-MISC CSV Validator & Auto-Chunker** | [1099.locafact.com](https://1099.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/us-irs-iris-1099-validator) | $39 / $99 | IRS Pub 5717 hygiene, Excel leading-zero SSN/ZIP catch, 100/250-row UTF-8 chunking & Copy B statements |
@@ -25,10 +26,11 @@ Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Swiss, Can
 | **AgentSEO Guard MCP (Static HTML SEO Diff Auditor)** | [agentseo.locafact.com](https://agentseo.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/agentseo-guard-mcp) | $29 / $79 | Remote Streamable HTTP MCP & Gemini CLI Extension generating reversible Git diffs |
 | **Workflow SEO & GEO Skills + Free SKILL.md Builder** | [skills.locafact.com](https://skills.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/workflow-seo-skills-free) | $19 / $29 | Deterministic SKILL.md generator, robots.txt AI crawler checker & llms.txt validator |
 
-## Install Locally via Homebrew (`macOS` / `Linux` — 7 Formulae)
+## Install Locally via Homebrew (`macOS` / `Linux` — 8 Formulae)
 
 ```bash
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
+brew install eu-eudr-geojson-validator     # EU EUDR GeoJSON & TRACES NT Repair
 brew install eu-sepa-pain001-v09-validator # EU SEPA ISO 20022 pain.001.001.09 XML
 brew install us-nacha-ach-validator        # US 94-Byte NACHA (.ach) Validator
 brew install us-irs-iris-1099-validator    # US IRS IRIS 1099-NEC / MISC CSV
