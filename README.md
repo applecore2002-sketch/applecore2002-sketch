@@ -1,27 +1,48 @@
-# LocaFact Open Tools — Zero-Upload Browser-Local Compliance & Dev Utilities
+# LocaFact — Privacy-First Compliance, Tax & Developer Tools (`*.locafact.com`)
 
-All core validation engines below are **MIT-licensed, zero-dependency Node.js / Browser ESM libraries** running **100% locally** (`Content-Security-Policy: connect-src 'none'`). No customer invoices, ABNs, IBANs, UTRs, or NDA security policies ever leave your device.
+Zero-upload, browser-local & offline CLI validators for **EU, UK, Swiss, Canadian, Australian, and B2B SaaS** teams — plus deterministic Cloudflare Edge MCP servers & Gemini CLI extensions.
 
-- **Interactive 10-Tool Directory Hub**: https://applecore2002-sketch.github.io/
-- **macOS / Linux Homebrew Tap**: `brew tap applecore2002-sketch/tools` (repo: https://github.com/applecore2002-sketch/homebrew-tools)
+- **Full Product Directory:** https://locafact.com/tools
+- **DA 96+ Tool Hub & `llms.txt`:** https://applecore2002-sketch.github.io/
+- **LocaFact Render Edge API & MCP:** https://locafact.com/workflows (`https://locafact.com/mcp`)
 
-## Open-Source Compliance & Developer Toolkit
+## 11 Live Compliance & Developer Tools (`*.locafact.com`)
 
-| Domain | Browser-Local Tool (`connect-src 'none'`) | MIT Repository (`v1.0+`) | Key Standards Covered |
-| :--- | :--- | :--- | :--- |
-| **EU E-Invoicing** | [eu-einvoice-precheck](https://eu-einvoice-precheck.applecore-mcp.workers.dev/) | [`eu-einvoice-precheck`](https://github.com/applecore2002-sketch/eu-einvoice-precheck) | XRechnung 3.0 (`BR-DE-15`), ZUGFeRD 2.3, Factur-X PDF/A-3 |
-| **EU BFSG & DSGVO** | [eu-bfsg-dsgvo-guard](https://eu-bfsg-dsgvo-guard.applecore-mcp.workers.dev/) | [`eu-bfsg-dsgvo-check`](https://github.com/applecore2002-sketch/eu-bfsg-dsgvo-check) | WCAG 2.2 AA / BFSG + DSGVO Google Fonts & tracker leaks + GitHub Action |
-| **UK HMRC CIS** | [uk-cis-pds-batch](https://uk-cis-pds-batch.applecore-mcp.workers.dev/) | [`uk-cis-pds-validator`](https://github.com/applecore2002-sketch/uk-cis-pds-validator) | UK 10-digit UTR Mod-11, CIS-340 PDS statements, CIS300 rounding |
-| **EU 27 VAT OSS (2026)** | [eu-vat-oss-reconciler](https://eu-vat-oss-reconciler.applecore-mcp.workers.dev/) | [`eu-vat-oss-reconciler`](https://github.com/applecore2002-sketch/eu-vat-oss-reconciler) | Verified 2026 rates (EE 24%, FI 25.5%, SK 23%, RO 21%), B2B reverse charge |
-| **Canada CPA-005 EFT** | [canada-cpa005-eft](https://canada-cpa005-eft.applecore-mcp.workers.dev/) | [`canada-cpa005-eft-validator`](https://github.com/applecore2002-sketch/canada-cpa005-eft-validator) | Payments Canada Standard 005 1,464-byte A/C/D/Z + Julian `0YYDDD` |
-| **Australia ATO TPAR** | [au-ato-tpar-generator](https://au-ato-tpar-generator.applecore-mcp.workers.dev/) | [`au-ato-tpar-validator`](https://github.com/applecore2002-sketch/au-ato-tpar-validator) | Official 11-digit ABN Mod-89, GST 1/11th, 628-byte `TPAR.C01` |
-| **Swiss SIX QR-Bill** | [swiss-qrbill-batch](https://swiss-qrbill-batch.applecore-mcp.workers.dev/) | [`swiss-qrbill-validator`](https://github.com/applecore2002-sketch/swiss-qrbill-validator) | SIX `SPC 0200` v2.0, CH/LI IBAN Mod-97, QR-IBAN IID `30000-31999`, QRR Mod-10 |
-| **B2B Security Vault** | [sec-questionnaire-vault](https://sec-questionnaire-vault.applecore-mcp.workers.dev/) | [`sec-questionnaire-vault`](https://github.com/applecore2002-sketch/sec-questionnaire-vault) | Deterministic Okapi BM25 + zero-hallucination `GAP` flagging + GitHub Action |
-| **CI/CD SEO & MCP** | [agentseo-guard](https://agentseo-guard.applecore-mcp.workers.dev/) | [`agentseo-guard-mcp`](https://github.com/applecore2002-sketch/agentseo-guard-mcp) | Reversible static HTML SEO/GEO diff + Official MCP Registry + GitHub Action |
-| **n8n Render API** | [locafact.com/workflows](https://locafact.com/workflows) | [`locafact-render-mcp`](https://github.com/applecore2002-sketch/locafact-render-mcp) | Deterministic HTML/SVG-to-PNG rendering for n8n & MCP |
+| Tool | Official Web App (Zero Upload) | Open-Source MIT CLI | One-Time Pro Pack | Scope |
+| --- | --- | --- | --- | --- |
+| **EU DAC7 & UK HMRC MRDPO DPI-XML v1.0** | [dac7.locafact.com](https://dac7.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-uk-dac7-dpi-validator) | €69 / €149 | EU-27 + UK DPI_OECD v1.0 XML, UK UTR Mod-11, IBAN Mod-97, €2,000/30-tx safe harbor, A4 Seller Statements |
+| **EU E-Invoice Precheck (XRechnung / ZUGFeRD / Factur-X)** | [einvoice.locafact.com](https://einvoice.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-einvoice-precheck) | €29 / €69 | EN 16931 & BR-DE-15 validator, DATEV EXTF & French FEC batch exporter |
+| **EU BFSG & DSGVO Compliance Guard** | [bfsg.locafact.com](https://bfsg.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-bfsg-dsgvo-check) | €29 / €79 | WCAG 2.2 AA unrounded contrast precision & DSGVO external CDN/Google Fonts leak scanner |
+| **UK HMRC CIS Monthly PDS & CIS300 Reconciler** | [cis.locafact.com](https://cis.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/uk-cis-pds-validator) | €34 / €89 | UK UTR Mod-11, 0%/20%/30% CIS deduction engine, printable A4 PDS batch & CIS300 summary |
+| **EU 27-Country Quarterly VAT OSS Reconciler (2026 Rates)** | [vatoss.locafact.com](https://vatoss.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-vat-oss-reconciler) | €39 / €89 | EU-27 2026 VAT rates (incl. FI 25.5%), €10,000 threshold, B2B reverse charge split |
+| **Canada CPA-005 1464-Byte EFT Generator** | [cpa005.locafact.com](https://cpa005.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/canada-cpa005-eft-validator) | $39 / $89 | Payments Canada Standard 005 1464-byte A/C/D/Z fixed-width EFT builder & 0YYDDD Julian dates |
+| **Australia ATO TPAR.C01 & ABN Mod-89 Validator** | [tpar.locafact.com](https://tpar.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/au-ato-tpar-validator) | $39 / $89 | 628-byte ATO TPAR.C01 generator & 11-digit ABN Modulus-89 checksum validator |
+| **Swiss SIX ISO-20022 QR-Bill Batch Validator** | [qrbill.locafact.com](https://qrbill.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/swiss-qrbill-validator) | €39 / €89 | SIX SPC 0200 QR-IBAN vs IBAN, QRR Mod-10 recursive checksum, ISO-11649 SCOR Mod-97 |
+| **B2B SaaS Security Questionnaire Local Vault** | [secvault.locafact.com](https://secvault.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/sec-questionnaire-vault) | $39 / $99 | Zero-hallucination SIG Lite / CAIQ CSV matcher from local Markdown/JSON policy vault |
+| **AgentSEO Guard MCP (Static HTML SEO Diff Auditor)** | [agentseo.locafact.com](https://agentseo.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/agentseo-guard-mcp) | $29 / $79 | Remote Streamable HTTP MCP & Gemini CLI Extension generating reversible Git diffs |
+| **Workflow SEO & GEO Skills + Free SKILL.md Builder** | [skills.locafact.com](https://skills.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/workflow-seo-skills-free) | $19 / $29 | Deterministic SKILL.md generator, robots.txt AI crawler checker & llms.txt validator |
 
-## CI/CD GitHub Actions (Zero External Dependencies)
+## Install Locally via Homebrew (`macOS` / `Linux`)
 
-- **Static HTML SEO/GEO**: `uses: applecore2002-sketch/agentseo-guard-action@v1`
-- **BFSG / WCAG & DSGVO Privacy Leaks**: `uses: applecore2002-sketch/eu-bfsg-dsgvo-check@v1.1.0`
-- **Security Questionnaire Vault Coverage**: `uses: applecore2002-sketch/sec-questionnaire-vault@v1.1.0`
+```bash
+brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
+brew install eu-uk-dac7-dpi-validator   # EU DAC7 & UK HMRC MRDPO DPI-XML v1.0
+brew install eu-bfsg-dsgvo-check        # German BFSG WCAG 2.2 AA & DSGVO Fonts
+brew install sec-questionnaire-vault    # Zero-Hallucination Security Questionnaire Vault
+brew install au-ato-tpar-validator      # Australia ATO TPAR.C01 & ABN Mod-89
+```
+
+## Install in Gemini CLI (`gemini-extension.json`)
+
+```bash
+gemini extensions install https://github.com/applecore2002-sketch/locafact-render-mcp
+gemini extensions install https://github.com/applecore2002-sketch/agentseo-guard-mcp
+```
+
+## Zero-Dependency GitHub Actions (CI/CD)
+
+- `applecore2002-sketch/eu-bfsg-dsgvo-check@v1.1.0` — Fail PRs on WCAG 2.2 AA contrast or DSGVO CDN leaks
+- `applecore2002-sketch/sec-questionnaire-vault@v1.1.0` — Check security questionnaire coverage in CI
+- `applecore2002-sketch/agentseo-guard-action@v1.0.0` — Static HTML SEO metadata guard
+
+All client-side compliance engines run 100% locally in your browser or Node.js CLI — zero file uploads, zero recurring SaaS subscriptions.
