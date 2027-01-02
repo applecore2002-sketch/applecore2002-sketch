@@ -6,10 +6,11 @@ Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Swiss, Can
 - **DA 96+ Tool Hub & `llms.txt`:** https://applecore2002-sketch.github.io/
 - **LocaFact Render Edge API & MCP:** https://locafact.com/workflows (`https://locafact.com/mcp`)
 
-## 20 Live Compliance, Payroll, Sustainability & Developer Tools (`*.locafact.com`)
+## 21 Live Compliance, Payroll, Sustainability & Developer Tools (`*.locafact.com`)
 
 | Tool | Official Web App (Zero Upload) | Open-Source MIT CLI | One-Time Pro | Scope |
 | --- | --- | --- | --- | --- |
+| **Australia ATO SuperStream SAFF CSV Validator & 12% SG Auditor** | [superstream.locafact.com](https://superstream.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/au-ato-superstream-saff-validator) | $49 / $119 | Q2 FY26-27 Super Guarantee due 28 Jan 2027: 11-digit ABN Mod-89, TFN Mod-11, APRA USI, SMSF ESA/BSB & 12.0% SG shortfall audit |
 | **US State Payroll SUTA ICESA 275-Byte Wage File Validator & Generator** | [icesa.locafact.com](https://icesa.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/us-suta-icesa-275-validator) | $49 / $119 | NASWA/ICESA 275-byte A/B/E/S/T/F builder & validator across 30+ states (due 31 Jan 2027): Excel leading-zero SSN guard & implied-cent S/T/F reconciliation |
 | **EU EC Sales List (ESL / German BZSt ZM) & EU-27 VAT Checksum Validator** | [esl.locafact.com](https://esl.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-ec-sales-list-zm-validator) | €49 / €119 | EU B2B reverse-charge returns (due 25 Jan 2027): EU-27 VAT math checksums, domestic/non-EU exclusion & whole-EUR BZSt ELSTER ZM CSV / ESL XML |
 | **Canada CRA T4 XML (T619 + T4Slip + T4Summary) Validator & Generator** | [t4.locafact.com](https://t4.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/canada-cra-t4-xml-validator) | $49 / $119 | CRA mandatory >=6 slips XML (due 28 Feb 2027): SIN Luhn Mod-10, 2026 CPP/CPP2/EI caps & T4Summary reconciliation |
@@ -31,23 +32,24 @@ Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Swiss, Can
 | **AgentSEO Guard MCP (Static HTML SEO Diff Auditor)** | [agentseo.locafact.com](https://agentseo.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/agentseo-guard-mcp) | $29 / $79 | Remote Streamable HTTP MCP & Gemini CLI Extension generating reversible Git diffs |
 | **Workflow SEO & GEO Skills + Free SKILL.md Builder** | [skills.locafact.com](https://skills.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/workflow-seo-skills-free) | $19 / $29 | Deterministic SKILL.md generator, robots.txt AI crawler checker & llms.txt validator |
 
-## Install Locally via Homebrew (`macOS` / `Linux` — 13 Formulae)
+## Install Locally via Homebrew (`macOS` / `Linux` — 14 Formulae)
 
 ```bash
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
-brew install us-suta-icesa-275-validator   # US State SUTA ICESA 275-Byte
-brew install eu-ec-sales-list-zm-validator # EU EC Sales List & German BZSt ZM
-brew install canada-cra-t4-xml-validator   # Canada CRA T4 XML (T619/T4Summary)
-brew install uk-hmrc-mtd-itsa-validator    # UK HMRC MTD for ITSA (SA103/SA105)
-brew install us-ssa-efw2-w2-validator      # US SSA EFW2 512-Byte W-2 (2026)
-brew install eu-eudr-geojson-validator     # EU EUDR GeoJSON & TRACES NT Repair
-brew install eu-sepa-pain001-v09-validator # EU SEPA ISO 20022 pain.001.001.09 XML
-brew install us-nacha-ach-validator        # US 94-Byte NACHA (.ach) Validator
-brew install us-irs-iris-1099-validator    # US IRS IRIS 1099-NEC / MISC CSV
-brew install eu-uk-dac7-dpi-validator      # EU DAC7 & UK HMRC MRDPO DPI-XML v1.0
-brew install eu-bfsg-dsgvo-check           # German BFSG WCAG 2.2 AA & DSGVO Fonts
-brew install sec-questionnaire-vault       # Security Questionnaire Local Vault
-brew install au-ato-tpar-validator         # Australia ATO TPAR.C01 & ABN Mod-89
+brew install au-ato-superstream-saff-validator # Australia SuperStream SAFF & 12% SG
+brew install us-suta-icesa-275-validator       # US State SUTA ICESA 275-Byte
+brew install eu-ec-sales-list-zm-validator     # EU EC Sales List & German BZSt ZM
+brew install canada-cra-t4-xml-validator       # Canada CRA T4 XML (T619/T4Summary)
+brew install uk-hmrc-mtd-itsa-validator        # UK HMRC MTD for ITSA (SA103/SA105)
+brew install us-ssa-efw2-w2-validator          # US SSA EFW2 512-Byte W-2 (2026)
+brew install eu-eudr-geojson-validator         # EU EUDR GeoJSON & TRACES NT Repair
+brew install eu-sepa-pain001-v09-validator     # EU SEPA ISO 20022 pain.001.001.09 XML
+brew install us-nacha-ach-validator            # US 94-Byte NACHA (.ach) Validator
+brew install us-irs-iris-1099-validator        # US IRS IRIS 1099-NEC / MISC CSV
+brew install eu-uk-dac7-dpi-validator          # EU DAC7 & UK HMRC MRDPO DPI-XML v1.0
+brew install eu-bfsg-dsgvo-check               # German BFSG WCAG 2.2 AA & DSGVO Fonts
+brew install sec-questionnaire-vault           # Security Questionnaire Local Vault
+brew install au-ato-tpar-validator             # Australia ATO TPAR.C01 & ABN Mod-89
 ```
 
 ## Install in Gemini CLI (`gemini-extension.json` + `GEMINI.md`)
