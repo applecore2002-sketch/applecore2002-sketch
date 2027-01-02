@@ -1,15 +1,16 @@
-# LocaFact — Privacy-First Compliance, Payroll, Tax & Developer Tools (`*.locafact.com`)
+# LocaFact — Privacy-First Security, Compliance, Payroll, Tax & Developer Tools (`*.locafact.com`)
 
-Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Poland, Switzerland, Canada, Australia, and B2B SaaS** teams — plus deterministic Cloudflare Edge MCP servers & Gemini CLI extensions (`gemini-cli-extension`).
+Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Poland, Switzerland, Canada, Australia, and B2B SaaS / AI Engineering** teams — plus deterministic Cloudflare Edge MCP servers & Gemini CLI extensions (`gemini-cli-extension`).
 
 - **Full Product Directory:** https://locafact.com/tools
 - **DA 96+ Tool Hub & `llms.txt`:** https://applecore2002-sketch.github.io/
 - **LocaFact Render Edge API & MCP:** https://locafact.com/workflows (`https://locafact.com/mcp`)
 
-## 22 Live Compliance, Payroll, Sustainability & Developer Tools (`*.locafact.com`)
+## 23 Live Security, Compliance, Payroll, Sustainability & Developer Tools (`*.locafact.com`)
 
 | Tool | Official Web App (Zero Upload) | Open-Source MIT CLI | One-Time Pro | Scope |
 | --- | --- | --- | --- | --- |
+| **Static OWASP MCP & SKILL.md Security + SHA-256 Pinning Auditor** | [mcpscan.locafact.com](https://mcpscan.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/mcp-skill-security-scanner) | $39 / $99 | Offline OWASP MCP01–MCP06 prompt injection, curl|bash, unpinned npx & SHA-256 rug-pull lockfile scanner + SARIF 2.1.0 CI CLI |
 | **Poland KSeF FA(3) XML Pre-Validator & CSV-to-FA(3) Builder** | [ksef.locafact.com](https://ksef.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/pl-ksef-fa3-xml-validator) | €49 / €119 | Mandatory Jan 1, 2027 Polish KSeF FA(3) namespace, 10-digit NIP Mod-11, API 2.4.0+ zero-BOM guard & P_13/P_14/P_15 VAT reconciliation |
 | **Australia ATO SuperStream SAFF CSV Validator & 12% SG Auditor** | [superstream.locafact.com](https://superstream.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/au-ato-superstream-saff-validator) | $49 / $119 | Q2 FY26-27 Super Guarantee due 28 Jan 2027: 11-digit ABN Mod-89, TFN Mod-11, APRA USI, SMSF ESA/BSB & 12.0% SG shortfall audit |
 | **US State Payroll SUTA ICESA 275-Byte Wage File Validator & Generator** | [icesa.locafact.com](https://icesa.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/us-suta-icesa-275-validator) | $49 / $119 | NASWA/ICESA 275-byte A/B/E/S/T/F builder & validator across 30+ states (due 31 Jan 2027): Excel leading-zero SSN guard & implied-cent S/T/F reconciliation |
@@ -33,10 +34,11 @@ Zero-upload, browser-local & offline CLI validators for **US, EU, UK, Poland, Sw
 | **AgentSEO Guard MCP (Static HTML SEO Diff Auditor)** | [agentseo.locafact.com](https://agentseo.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/agentseo-guard-mcp) | $29 / $79 | Remote Streamable HTTP MCP & Gemini CLI Extension generating reversible Git diffs |
 | **Workflow SEO & GEO Skills + Free SKILL.md Builder** | [skills.locafact.com](https://skills.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/workflow-seo-skills-free) | $19 / $29 | Deterministic SKILL.md generator, robots.txt AI crawler checker & llms.txt validator |
 
-## Install Locally via Homebrew (`macOS` / `Linux` — 15 Formulae)
+## Install Locally via Homebrew (`macOS` / `Linux` — 16 Formulae)
 
 ```bash
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
+brew install mcp-skill-security-scanner        # Static OWASP MCP & SKILL.md Scanner
 brew install pl-ksef-fa3-xml-validator         # Poland KSeF FA(3) XML (Jan 1, 2027)
 brew install au-ato-superstream-saff-validator # Australia SuperStream SAFF & 12% SG
 brew install us-suta-icesa-275-validator       # US State SUTA ICESA 275-Byte
