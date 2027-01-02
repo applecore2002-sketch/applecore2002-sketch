@@ -1,15 +1,16 @@
-# LocaFact — Privacy-First Security, Compliance, Payroll, Tax & Developer Tools (`*.locafact.com`)
+# LocaFact — 25 Privacy-First Security, Compliance, Payroll, Tax & Developer Tools (`*.locafact.com`)
 
 Zero-upload, browser-local & offline CLI validators for **US, EU, Belgium, UK, Poland, Switzerland, Canada, Australia, and B2B SaaS / AI Engineering** teams — plus deterministic Cloudflare Edge MCP servers & Gemini CLI extensions (`gemini-cli-extension`).
 
-- **Full Product Directory:** https://locafact.com/tools
+- **Full Product Directory (25 Tools):** https://locafact.com/tools
 - **DA 96+ Tool Hub & `llms.txt`:** https://applecore2002-sketch.github.io/
 - **LocaFact Render Edge API & MCP:** https://locafact.com/workflows (`https://locafact.com/mcp`)
 
-## 24 Live Security, Compliance, Payroll, Sustainability & Developer Tools (`*.locafact.com`)
+## 25 Live Security, Compliance, Payroll, Sustainability & Developer Tools (`*.locafact.com`)
 
 | Tool | Official Web App (Zero Upload) | Open-Source MIT CLI | One-Time Pro | Scope |
 | --- | --- | --- | --- | --- |
+| **US IRS Form W-9 TIN Hygiene & 24% Backup Withholding / CP2100 B-Notice Auditor** | [w9.locafact.com](https://w9.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/us-irs-w9-tin-hygiene-validator) | $39 / $99 | Pre-1099-NEC (due Feb 1, 2027) offline audit: 82 official IRS EIN prefixes, Excel 8-digit SSN catch, SMLLC warnings, 24% Form 945 exposure & 1st/2nd B-Notices |
 | **Belgium & EU Peppol BIS 3.0 UBL 2.1 XML Pre-Validator & Builder** | [peppol.locafact.com](https://peppol.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/eu-peppol-bis3-ubl-validator) | €49 / €119 | Mandatory Belgian B2B Peppol BIS 3.0 & EN 16931 UBL 2.1 pre-validator: 0208 KBO/BCE Mod-97, 20+ EAS schemes, R003 BuyerRef & BR-CO-10/15 math |
 | **Static OWASP MCP & SKILL.md Security + SHA-256 Pinning Auditor** | [mcpscan.locafact.com](https://mcpscan.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/mcp-skill-security-scanner) | $39 / $99 | Offline OWASP MCP01–MCP06 prompt injection, curl|bash, unpinned npx & SHA-256 rug-pull lockfile scanner + SARIF 2.1.0 CI CLI |
 | **Poland KSeF FA(3) XML Pre-Validator & CSV-to-FA(3) Builder** | [ksef.locafact.com](https://ksef.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/pl-ksef-fa3-xml-validator) | €49 / €119 | Mandatory Jan 1, 2027 Polish KSeF FA(3) namespace, 10-digit NIP Mod-11, API 2.4.0+ zero-BOM guard & P_13/P_14/P_15 VAT reconciliation |
@@ -35,10 +36,11 @@ Zero-upload, browser-local & offline CLI validators for **US, EU, Belgium, UK, P
 | **AgentSEO Guard MCP (Static HTML SEO Diff Auditor)** | [agentseo.locafact.com](https://agentseo.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/agentseo-guard-mcp) | $29 / $79 | Remote Streamable HTTP MCP & Gemini CLI Extension generating reversible Git diffs |
 | **Workflow SEO & GEO Skills + Free SKILL.md Builder** | [skills.locafact.com](https://skills.locafact.com/) | [MIT CLI](https://github.com/applecore2002-sketch/workflow-seo-skills-free) | $19 / $29 | Deterministic SKILL.md generator, robots.txt AI crawler checker & llms.txt validator |
 
-## Install Locally via Homebrew (`macOS` / `Linux` — 17 Formulae)
+## Install Locally via Homebrew (`macOS` / `Linux` — 18 Formulae)
 
 ```bash
 brew tap applecore2002-sketch/tools https://github.com/applecore2002-sketch/homebrew-tools
+brew install us-irs-w9-tin-hygiene-validator   # US IRS W-9 TIN & 24% Form 945
 brew install eu-peppol-bis3-ubl-validator      # Belgium & EU Peppol BIS 3.0 UBL
 brew install mcp-skill-security-scanner        # Static OWASP MCP & SKILL.md Scanner
 brew install pl-ksef-fa3-xml-validator         # Poland KSeF FA(3) XML (Jan 1, 2027)
